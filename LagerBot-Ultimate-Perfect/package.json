@@ -1,0 +1,32 @@
+{
+  "name": "lager-geld-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Discord Bot: Lager (Items) + Geldsystem (Grün/Schwarz) mit Buttons & Logs in SQLite",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "build": "npm install",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.0",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": "20.x",
+    "npm": ">=8.0.0"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "sqlite",
+    "inventory",
+    "economy"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
